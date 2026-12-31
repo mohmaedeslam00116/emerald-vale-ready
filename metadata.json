@@ -1,0 +1,6 @@
+{
+  "name": "Emerald Vale",
+  "description": "Classic 16-bit pixel art real-time action RPG with virtual joystick controls, three interconnected zones, inventory management, and offline Room saves.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
